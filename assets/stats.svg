@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 230" width="1080" height="230" role="img" aria-label="Mehrshad open-source stats: 24 pull requests, 15 open-source projects, 6 merged PRs, 10+ localized apps">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 230" width="1080" height="230" role="img" aria-label="Mehrshad open-source stats: 17 pull requests, 14 open-source projects, 4 merged PRs, 10+ localized apps">
   <defs>
     <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0b1120"/>
@@ -31,17 +31,17 @@
     <!-- Cards -->
     <g>
       <rect x="48" y="82" width="222" height="118" rx="14" fill="url(#scard)" stroke="#ffffff" stroke-opacity="0.12"/>
-      <text x="159" y="140" text-anchor="middle" font-size="44" font-weight="800" fill="#ffffff">24</text>
+      <text x="159" y="140" text-anchor="middle" font-size="44" font-weight="800" fill="#ffffff">17</text>
       <text x="159" y="170" text-anchor="middle" font-size="14" font-weight="600" fill="#94a3b8">Pull Requests</text>
     </g>
     <g>
       <rect x="290" y="82" width="222" height="118" rx="14" fill="url(#scard)" stroke="#ffffff" stroke-opacity="0.12"/>
-      <text x="401" y="140" text-anchor="middle" font-size="44" font-weight="800" fill="#ffffff">15</text>
+      <text x="401" y="140" text-anchor="middle" font-size="44" font-weight="800" fill="#ffffff">14</text>
       <text x="401" y="170" text-anchor="middle" font-size="14" font-weight="600" fill="#94a3b8">OSS Projects</text>
     </g>
     <g>
       <rect x="532" y="82" width="222" height="118" rx="14" fill="url(#scard)" stroke="#22c55e" stroke-opacity="0.35"/>
-      <text x="643" y="140" text-anchor="middle" font-size="44" font-weight="800" fill="#86efac">6</text>
+      <text x="643" y="140" text-anchor="middle" font-size="44" font-weight="800" fill="#86efac">4</text>
       <text x="643" y="170" text-anchor="middle" font-size="14" font-weight="600" fill="#94a3b8">Merged PRs</text>
     </g>
     <g>
