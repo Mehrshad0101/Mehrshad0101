@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-label="Mehrshad — Android Developer, Persian Localization and Serverless Bots">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1280" height="300" rx="24" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1280" height="300" rx="24" fill="url(#grid)"/>
+  <circle cx="1080" cy="40" r="190" fill="url(#glow1)"/>
+  <circle cx="170" cy="290" r="170" fill="url(#glow2)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="298.5" rx="23.25" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <!-- Left: identity -->
+  <g font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+    <text x="72" y="74" font-size="15" font-weight="700" letter-spacing="3.2" fill="#67e8f9">ANDROID DEVELOPER  ·  OPEN-SOURCE CONTRIBUTOR</text>
+    <text x="70" y="150" font-size="68" font-weight="800" fill="#ffffff" letter-spacing="-1">Mehrshad</text>
+    <text x="72" y="190" font-size="21" font-weight="500" fill="#cbd5e1">Kotlin &amp; Java  ·  Persian Localization (fa / RTL)  ·  Serverless Telegram Bots</text>
+    <rect x="72" y="212" width="120" height="4" rx="2" fill="url(#accent)"/>
+
+    <!-- Pills -->
+    <g font-size="14" font-weight="600">
+      <rect x="72" y="236" width="112" height="34" rx="17" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="128" y="258" text-anchor="middle" fill="#e2e8f0">Android</text>
+
+      <rect x="196" y="236" width="112" height="34" rx="17" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="252" y="258" text-anchor="middle" fill="#e2e8f0">Kotlin</text>
+
+      <rect x="320" y="236" width="182" height="34" rx="17" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="411" y="258" text-anchor="middle" fill="#e2e8f0">Jetpack Compose</text>
+
+      <rect x="514" y="236" width="198" height="34" rx="17" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="613" y="258" text-anchor="middle" fill="#e2e8f0">Cloudflare Workers</text>
+
+      <rect x="724" y="236" width="160" height="34" rx="17" fill="#22c55e" fill-opacity="0.14" stroke="#22c55e" stroke-opacity="0.55"/>
+      <circle cx="746" cy="253" r="5" fill="#4ade80"/>
+      <text x="812" y="258" text-anchor="middle" fill="#86efac">Open to work</text>
+    </g>
+  </g>
+
+  <!-- Right: code card -->
+  <g transform="translate(940 48)">
+    <rect x="0" y="0" width="290" height="204" rx="16" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.14"/>
+    <circle cx="24" cy="24" r="6" fill="#f87171"/>
+    <circle cx="44" cy="24" r="6" fill="#fbbf24"/>
+    <circle cx="64" cy="24" r="6" fill="#34d399"/>
+    <text x="284" y="28" text-anchor="end" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="600" fill="#94a3b8">developer.kt</text>
+    <line x1="0" y1="44" x2="290" y2="44" stroke="#ffffff" stroke-opacity="0.09"/>
+
+    <g font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13.5" font-weight="500">
+      <text x="22" y="74" fill="#c084fc">class</text>
+      <text x="70" y="74" fill="#e2e8f0">Developer</text>
+      <text x="146" y="74" fill="#94a3b8">{</text>
+
+      <text x="40" y="102" fill="#c084fc">val</text>
+      <text x="72" y="102" fill="#67e8f9">focus</text>
+      <text x="118" y="102" fill="#94a3b8">=</text>
+      <text x="136" y="102" fill="#fbbf24">[</text>
+      <text x="146" y="102" fill="#a5f3fc">"Android"</text>
+      <text x="222" y="102" fill="#94a3b8">,</text>
+
+      <text x="156" y="124" fill="#a5f3fc">"i18n / RTL"</text>
+      <text x="256" y="124" fill="#94a3b8">,</text>
+
+      <text x="146" y="146" fill="#a5f3fc">"Bots"</text>
+      <text x="196" y="146" fill="#fbbf24">]</text>
+
+      <text x="40" y="174" fill="#c084fc">val</text>
+      <text x="72" y="174" fill="#67e8f9">status</text>
+      <text x="126" y="174" fill="#94a3b8">=</text>
+      <text x="144" y="174" fill="#86efac">"open to work"</text>
+    </g>
+  </g>
+</svg>

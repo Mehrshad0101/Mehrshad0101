@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 230" width="1080" height="230" role="img" aria-label="Mehrshad open-source stats: 24 pull requests, 15 open-source projects, 6 merged PRs, 10+ localized apps">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="60%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="sline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="scard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+    <radialGradient id="sglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1080" height="230" rx="24" fill="url(#sbg)"/>
+  <circle cx="990" cy="20" r="150" fill="url(#sglow)"/>
+  <rect x="0.75" y="0.75" width="1078.5" height="228.5" rx="23.25" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+  <rect x="48" y="30" width="120" height="4" rx="2" fill="url(#sline)"/>
+
+  <g font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+    <text x="48" y="62" font-size="14" font-weight="700" letter-spacing="2.4" fill="#67e8f9">OPEN-SOURCE IMPACT</text>
+
+    <!-- Cards -->
+    <g>
+      <rect x="48" y="82" width="222" height="118" rx="14" fill="url(#scard)" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="159" y="140" text-anchor="middle" font-size="44" font-weight="800" fill="#ffffff">24</text>
+      <text x="159" y="170" text-anchor="middle" font-size="14" font-weight="600" fill="#94a3b8">Pull Requests</text>
+    </g>
+    <g>
+      <rect x="290" y="82" width="222" height="118" rx="14" fill="url(#scard)" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="401" y="140" text-anchor="middle" font-size="44" font-weight="800" fill="#ffffff">15</text>
+      <text x="401" y="170" text-anchor="middle" font-size="14" font-weight="600" fill="#94a3b8">OSS Projects</text>
+    </g>
+    <g>
+      <rect x="532" y="82" width="222" height="118" rx="14" fill="url(#scard)" stroke="#22c55e" stroke-opacity="0.35"/>
+      <text x="643" y="140" text-anchor="middle" font-size="44" font-weight="800" fill="#86efac">6</text>
+      <text x="643" y="170" text-anchor="middle" font-size="14" font-weight="600" fill="#94a3b8">Merged PRs</text>
+    </g>
+    <g>
+      <rect x="774" y="82" width="258" height="118" rx="14" fill="url(#scard)" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="903" y="140" text-anchor="middle" font-size="44" font-weight="800" fill="#ffffff">10+</text>
+      <text x="903" y="170" text-anchor="middle" font-size="14" font-weight="600" fill="#94a3b8">Apps Localized to Persian</text>
+    </g>
+  </g>
+</svg>
